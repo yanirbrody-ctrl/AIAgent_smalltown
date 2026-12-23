@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.claude/skills/lab10-collect/
+transcripts/
+week10_transcripts.md
+lesson/
+lab10_files_report.md
